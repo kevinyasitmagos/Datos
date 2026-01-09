@@ -1,4 +1,3 @@
 Nombre: Kevin Yasit Magos López
 Edad: 18 años
 Especialidad: Ing. Redes Digitales
-Universidad: UTEZ
